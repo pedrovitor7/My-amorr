@@ -1,0 +1,51 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f9e3e3;
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+.header_text {
+    font-size: 3em;
+    color: #d32f2f;
+}
+
+.gif_container img {
+    width: 100%; 
+    max-width: 500px; 
+    height: auto; 
+}
+.btn-destaque {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 22px 40px;
+    font-size: 26px;
+    font-weight: bold;
+    color: #fff;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    border-radius: 14px;
+    text-decoration: none;
+    box-shadow: 0 10px 25px rgba(255, 65, 108, 0.6);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    animation: pulse 1.5s infinite;
+}
+
+/* Efeito ao passar o mouse */
+.btn-destaque:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 35px rgba(255, 65, 108, 0.8);
+}
+
+/* Animação chamando atenção */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+    100% { transform: scale(1); }
+}
